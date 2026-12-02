@@ -38,3 +38,5 @@ Map rendering and all API calls are real, not mocked. All example stops are inve
 ## Return to WasteTracker
 
 Review the actual results before integrating into the System Prototype. Return to Round Planning: moving Regular Services across Rounds, weekdays and recurrence periods; preserve independent dated Job/Trip operational changes.
+
+Road route distances are displayed in UK miles; Google’s original distance in metres remains available in diagnostics. Duration remains in minutes.
